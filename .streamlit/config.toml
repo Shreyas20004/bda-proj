@@ -1,0 +1,7 @@
+# Basic Streamlit configuration for local and Cloud
+[server]
+headless = true
+
+[theme]
+base = "light"
+primaryColor = "#6c6cff"
